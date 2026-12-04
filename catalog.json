@@ -1,0 +1,25 @@
+{
+ "id": "w120",
+ "title": "元永本古今集",
+ "yomi": "げんえいぼんこきんしゅう",
+ "aliases": [],
+ "writer": "伝源俊頼",
+ "writerYomi": "でん みなもとのとしより",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "witnesses": [
+  {
+   "name": "元永本古今集",
+   "kind": "",
+   "holder": "",
+   "source": "kana-meiseki",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL1144810_%E3%81%8B%E3%81%AA%E5%90%8D%E8%B9%9F%E5%85%A8%E9%9B%86_%E7%AC%AC11.pdf",
+   "images": "",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
